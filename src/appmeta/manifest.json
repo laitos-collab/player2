@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.laitos-collab.player2",
+  "name": "Player 2",
+  "version": "0.1.0",
+  "api_version": "27.12.0",
+  "description": "A direct line to your gaming buddy: Telegram pings light up the bar, you answer with the wheel.",
+  "author": "laitos-collab"
+}

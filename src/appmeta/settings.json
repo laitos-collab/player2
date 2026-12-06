@@ -1,0 +1,42 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "token": {
+      "type": "string",
+      "label": "Telegram bot token from @BotFather (empty: demo)",
+      "default": "",
+      "max_length": 64
+    },
+    "friend": {
+      "type": "string",
+      "label": "Your friend's name",
+      "default": "Player 2",
+      "max_length": 12
+    },
+    "zone": {
+      "type": "enum",
+      "label": "Your friend's time zone",
+      "default": "paris",
+      "options": [
+        { "value": "paris", "label": "France, Belgium, Switzerland (Paris)" },
+        { "value": "london", "label": "UK, Ireland, Portugal (London)" },
+        { "value": "montreal", "label": "Quebec, Ontario, New York" },
+        { "value": "chicago", "label": "Central America (Chicago)" },
+        { "value": "vancouver", "label": "Pacific (Vancouver, LA)" },
+        { "value": "tokyo", "label": "Japan (Tokyo)" }
+      ]
+    },
+    "place": {
+      "type": "string",
+      "label": "Your friend's place (shown with their time)",
+      "default": "France",
+      "max_length": 12
+    },
+    "quiet": {
+      "type": "boolean",
+      "label": "Silent replies during your friend's night (23:00-08:00)",
+      "default": true
+    }
+  }
+}
